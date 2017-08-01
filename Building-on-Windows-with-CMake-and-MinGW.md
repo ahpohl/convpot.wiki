@@ -1,7 +1,7 @@
 Follow these steps (tested on Windows 7):
 
 1. Download and execute the [CMake Win32 Installer](http://www.cmake.org/download/). Make sure to set the PATH variable for the current user or system wide during installation.
-1. Download and install [mingw-w64](http://mingw-w64.yaxm.org/doku.php/download/mingw-builds). Use the defaults and make sure you choose the i686 (32 bit) version.
+1. Download and install [mingw-w64](http://mingw-w64.yaxm.org/doku.php/download/mingw-builds). Make sure you choose the i686 (32 bit) version (leave other options at the defaults).
 1. If you do not have Microsoft Access installed, download and install the [Microsoft Access 2010 Runtime] (https://www.microsoft.com/en-us/download/details.aspx?id=10910). You only need to install the 32 bit version.
 1. Download convpot using git or by downloading a zip archive and unzipping it.
 1. Locate the ODBC dynamic library bundled with Windows and copy the file `odbc32.dll` to the convpot\odbc project folder. The 32 bit version of the library is located in the C:\Windows\SysWOW64 folder (on 64 bit Windows) or C:\Windows\System32 (on 32 bit Windows). The dynamic library is needed during linking of the executable. 
