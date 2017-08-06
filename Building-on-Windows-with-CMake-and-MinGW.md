@@ -14,3 +14,9 @@ cmake .. -G "MinGW Makefiles"
 mingw32-make
 ```
 If all goes well you should now have `convpot.exe`.
+
+Optionally create a zip archive with binaries, documentation and examples:
+```
+cd build
+mingw32-make package
+```
