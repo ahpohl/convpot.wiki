@@ -1,3 +1,4 @@
+## Compile
 Follow these steps (tested on Windows 7):
 
 1. Download and execute the [CMake Win32 Installer](http://www.cmake.org/download/). Make sure to set the PATH variable for the current user or system wide during installation.
@@ -15,8 +16,10 @@ mingw32-make
 ```
 If all goes well you should now have `convpot.exe`.
 
+## Create installer
 Optionally create a zip archive with binaries, documentation and examples:
 ```
 cd build
 mingw32-make package
 ```
+The zip file `convpot-x.y.z-win32.zip` is located in the build folder.
