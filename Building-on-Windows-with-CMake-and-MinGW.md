@@ -16,7 +16,7 @@ mingw32-make
 ```
 If all goes well you should now have `convpot.exe`.
 
-## Create installer
+## Create zip installer
 Optionally create a zip archive with binaries, documentation and examples:
 ```
 cd build
