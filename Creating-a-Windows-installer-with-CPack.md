@@ -9,6 +9,7 @@ mingw32-make package
 or
 ```
 cd build
+mingw32-make
 cpack ..
 ```
 
