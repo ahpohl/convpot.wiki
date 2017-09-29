@@ -6,6 +6,10 @@ Follow these steps (tested on Windows 7):
 1. Clone the [Convpot git repository](https://github.com/ahpohl/convpot.git) to your local computer.
 1. Locate the ODBC dynamic library bundled with Windows and copy the file `odbc32.dll` to the `odbc` project folder. The 32 bit version of the library is located in the `C:\Windows\SysWOW64` folder (on 64 bit Windows) or `C:\Windows\System32` (on 32 bit Windows). The dynamic library is needed during linking of the executable. 
 1. Open a MinGW shell by running `mingw-w64.bat`. Navigate to the folder where you just put Convpot.
+1. Copy CMake build file for Windows:
+```
+copy cmake\CMakeLists.txt.windows CMakeLists.txt
+```
 1. Execute the following commands:
 ```
 mkdir build
