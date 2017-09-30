@@ -13,7 +13,7 @@ makepkg -s
 ```
 sudo pacman -U convpot-1.1.7-1-x86_64.pkg.tar.xz
 ```
-4. Convpot needs an unixODBC source for MDBTools to work. To add a ODBC driver source for Microsoft Access databases, you need to add the driver to /etc/odbcinst.ini.
+4. Convpot needs an unixODBC source for MDBTools to work. To add a ODBC driver source for Microsoft Access databases, you need to add the driver to `/etc/odbcinst.ini`.
 ```
 [MDBToolsODBC]
 Description=MDBTools Driver
